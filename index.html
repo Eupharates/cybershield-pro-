@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield Pro+</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20260402c">
+</head>
+<body>
+  <div id="particles-js"></div>
+  <div class="ambient-grid"></div>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#top" aria-label="CyberShield home">
+        <img src="assets/images/logo.png" alt="CyberShield logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
+        <a href="#support">Customer Support</a>
+        <span class="nav-user hidden" id="navUserBadge"></span>
+        <a class="nav-login" href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="landing-hero container">
+      <div class="hero-card reveal">
+        <h1>Secure Your Digital World</h1>
+        <p>Analyze websites, detect payment fraud, test password security, generate strong passwords, and inspect suspicious emails.</p>
+      </div>
+    </section>
+
+    <section class="feature-strip container reveal delay-1">
+      <button class="feature-tile" data-target="scan.html" type="button">
+        <span>Website Scan</span>
+      </button>
+      <button class="feature-tile" data-target="fraud-check.html" type="button">
+        <span>Payment Identification</span>
+      </button>
+      <button class="feature-tile otp-feature-tile" data-target="otp-detection.html" type="button">
+        <span>Fake OTP Detection</span>
+      </button>
+      <button class="feature-tile" data-target="password-test.html" type="button">
+        <span>Password Security Test</span>
+      </button>
+      <button class="feature-tile" data-target="password-suggestion.html" type="button">
+        <span>Strong Password Suggestion</span>
+      </button>
+      <button class="feature-tile" data-target="email-fraud.html" type="button">
+        <span>Email Fraud Detection</span>
+      </button>
+    </section>
+
+    <section id="about" class="info-section container reveal">
+      <div class="section-card">
+        <p class="eyebrow">About</p>
+        <h2>Brief About CyberShield</h2>
+        <p>CyberShield Pro+ is a cyber awareness and threat-checking platform where users can open security tools after login, inspect suspicious inputs, keep search history, submit complaints, and manage their account from one protected workspace.</p>
+      </div>
+    </section>
+
+    <section id="support" class="support-section container reveal delay-1">
+      <div class="section-card support-card">
+        <div>
+          <p class="eyebrow">Customer Support</p>
+          <h2>Support for login, scanning, and reports</h2>
+          <p>Need help? Open customer support for request forms, common guidance, and FAQ access.</p>
+        </div>
+        <div class="support-actions">
+          <a class="support-link" href="support.html">Open Customer Support</a>
+          <a class="support-link secondary" href="login.html">Login First</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js?v=20260403a"></script>
+  <script src="js/scanner.js?v=20260329k"></script>
+  <script src="js/fraud.js?v=20260402c"></script>
+  <script src="js/chart.js?v=20260329k"></script>
+  <script src="js/main.js?v=20260403a"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+  <script src="js/particles-config.js"></script>
+</body>
+</html>
+
+

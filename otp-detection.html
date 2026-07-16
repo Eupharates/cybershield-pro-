@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fake OTP Detection - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app-pages.css?v=20260402b">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header"><nav class="navbar container"><a class="brand" href="index.html"><img src="assets/images/logo.png" alt="CyberShield logo"><div><strong>CyberShield</strong><span>Pro+ Defense Suite</span></div></a><div class="nav-links"><a href="index.html">Home</a><a href="features.html">Features</a><a href="support.html">Customer Support</a><a href="profile.html">Profile</a></div></nav></header>
+    <main class="main container">
+      <button class="back-link" data-fallback="features.html" type="button">< Back</button>
+      <section class="hero-card"><div class="otp-hero-badge"><span>Dedicated OTP Scam Scanner</span></div><p class="eyebrow">Fake OTP Detection</p><h1>Fake OTP Scam Detection</h1><p class="lead">Analyze suspicious OTP messages for urgency, forced verification, click prompts, shortened links, and OTP-sharing traps.</p><div class="note">Estimated rule-based confidence: around 80% for common fake OTP scam patterns. It is not a guaranteed 100% real-world accuracy score.</div></section>
+      <section class="layout wide-narrow" style="margin-top:18px;">
+        <div class="feature-side-stack">
+          <div class="panel"><label for="otpMessageInput">OTP Message</label><textarea id="otpMessageInput" rows="7" placeholder="Paste the suspicious OTP message here"></textarea><button id="runOtpDetectionBtn" class="btn btn-primary" type="button">Run Fake OTP Detection</button><div class="note">Working: checks OTP keywords, urgent verify wording, click-now prompts, shortened URLs, and OTP-sharing requests.</div></div>
+          <section id="otpComparisonPanel" class="feature-side-stack hidden">
+            <article class="chart-card">
+              <div class="card-head"><h3>OTP Risk Comparison</h3></div>
+              <canvas id="otpComparisonChart" width="520" height="260"></canvas>
+            </article>
+            <article class="list-card">
+              <div class="card-head"><h3>Comparison Notes</h3></div>
+              <div id="otpComparisonNotes" class="list"></div>
+            </article>
+          </section>
+        </div>
+        <div id="featureResult" class="result-card"><p class="muted">Run the fake OTP detection tool to view the full analysis.</p></div>
+      </section>
+    </main>
+  </div>
+<script src="js/storage.js?v=20260402a"></script><script src="js/auth.js?v=20260403a"></script><script src="js/scanner.js?v=20260402a"></script><script src="js/fraud.js?v=20260402c"></script><script src="js/chart.js?v=20260402e"></script><script src="js/api.js?v=20260329k"></script><script src="js/app.js?v=20260403a"></script>
+</body>
+</html>

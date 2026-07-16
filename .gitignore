@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+.DS_Store
+
+# Study/viva material - exclude from public repo
+internship-viva-*
+implementation-code-*
+main_prj.*
+mini_prj.*
+DUMMY_DATA.txt

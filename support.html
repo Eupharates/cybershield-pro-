@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Support - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app-pages.css?v=20260329k">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="CyberShield logo"><div><strong>CyberShield</strong><span>Pro+ Defense Suite</span></div></a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="features.html">Features</a><a href="support.html">Customer Support</a><a href="profile.html">Profile</a></div>
+      </nav>
+    </header>
+    <main class="main container">
+      <button class="back-link" data-fallback="features.html" type="button">< Back</button>
+      <section class="hero-card">
+        <p class="eyebrow">Customer Support</p>
+        <h1>Support Desk & FAQ</h1>
+        <p class="lead">Open the support desk for personal help, or switch to frequently asked questions for quick answers.</p>
+      </section>
+      <div class="support-tabs">
+        <button class="tab-button active" data-support-tab="desk" type="button">Support Desk</button>
+        <button class="tab-button" data-support-tab="faq" type="button">Frequently Asked Questions</button>
+      </div>
+      <section class="layout two-col" data-support-panel="desk">
+        <div class="panel">
+          <label for="supportName">Name</label>
+          <input id="supportName" type="text" placeholder="Your name">
+          <label for="supportMessage">Support Request</label>
+          <textarea id="supportMessage" rows="6" placeholder="Describe the issue you need help with"></textarea>
+          <button id="supportSubmitBtn" class="btn btn-primary" type="button">Submit Support Request</button>
+          <div id="supportMessageBox" class="note">Customer support request form is ready.</div>
+        </div>
+        <div class="list-card">
+          <div class="card-head"><h3>Customer Care Interface</h3></div>
+          <div class="list">
+            <article class="item"><div><strong>Live Support Email</strong><p>support@cybershieldpro.local</p></div></article>
+            <article class="item"><div><strong>Priority Case</strong><p>Fraud complaint, login access issue, or dangerous site report</p></div></article>
+            <article class="item"><div><strong>Response Workflow</strong><p>Request saved, reviewed, and linked to your user account history</p></div></article>
+          </div>
+        </div>
+      </section>
+      <section class="list-card hidden" data-support-panel="faq">
+        <div class="list">
+          <article class="item"><div><strong>Do I need login for every feature?</strong><p>Yes. Feature access is protected so searches and history are linked to your user account.</p></div></article>
+          <article class="item"><div><strong>Where can I see my previous searches?</strong><p>Open Profile to view feature history, complaints, feedback, and account details.</p></div></article>
+          <article class="item"><div><strong>How does admin access work?</strong><p>Only the admin email and password can unlock the admin dashboard.</p></div></article>
+          <article class="item"><div><strong>Can I report a suspicious result?</strong><p>Yes. Use the complaint area from your profile or support workflow.</p></div></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/auth.js?v=20260403a"></script>
+  <script src="js/scanner.js?v=20260329k"></script>
+  <script src="js/fraud.js?v=20260402c"></script>
+  <script src="js/chart.js?v=20260402e"></script>
+  <script src="js/api.js?v=20260329k"></script>
+  <script src="js/app.js?v=20260403a"></script>
+</body>
+</html>
+
+

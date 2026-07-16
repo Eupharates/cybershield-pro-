@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/auth.css?v=20260329k">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-shell">
+      <section class="auth-panel">
+        <a class="auth-brand" href="index.html">
+          <img src="assets/images/logo.png" alt="CyberShield logo">
+          <div>
+            <strong>CyberShield</strong>
+            <span>Pro+ Defense Suite</span>
+          </div>
+        </a>
+        <p class="panel-eyebrow">Secure Access</p>
+        <h1 class="panel-title">Login to open your chosen security tool.</h1>
+        <p class="panel-copy">After login, CyberShield will take you directly to the feature you selected from the homepage.</p>
+        <button class="auth-home-link" type="button" onclick="history.back()">< Back</button>
+      </section>
+
+      <section class="auth-box">
+        <img src="assets/images/logo.png" alt="CyberShield logo" class="auth-logo">
+        <h2>Login</h2>
+        <p class="auth-subtitle">Use your CyberShield account to continue.</p>
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" type="email" placeholder="you@example.com">
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" type="password" placeholder="Enter your password">
+        <button id="pageLoginBtn" type="button">Login</button>
+        <div id="authPageMessage" class="helper-card">No user logged in yet.</div>
+        <div class="auth-links">
+          <p><a href="signup.html">Create Account</a></p>
+          <p><a href="forgot-password.html">Forgot Password?</a></p>
+          <p><a href="admin-login.html">Admin Login</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="js/auth.js?v=20260403a"></script>
+  <script src="js/scanner.js?v=20260329k"></script>
+  <script src="js/fraud.js?v=20260329k"></script>
+  <script src="js/chart.js?v=20260329k"></script>
+  <script src="js/api.js?v=20260329k"></script>
+  <script src="js/app.js?v=20260403a"></script>
+</body>
+</html>
+
+

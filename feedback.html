@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app-pages.css?v=20260329k">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="CyberShield logo"><div><strong>CyberShield</strong><span>Pro+ Defense Suite</span></div></a>
+        <div class="nav-links"><a href="dashboard.html">Dashboard</a><a href="profile.html">Profile</a><a href="complaint.html">Complaint</a><a href="login.html">Login</a></div>
+      </nav>
+    </header>
+    <main class="main container">
+      <section class="hero-card">
+        <p class="eyebrow">Module 7</p>
+        <h1>Feedback & Customer Support</h1>
+        <p class="lead">Tell us what helped, what felt unclear, and where CyberShield should improve next.</p>
+      </section>
+      <section class="layout two-col" style="margin-top:18px;">
+        <div class="panel">
+          <label for="feedbackName">Name</label>
+          <input id="feedbackName" type="text" placeholder="Your name">
+          <label for="feedbackText">Feedback</label>
+          <textarea id="feedbackText" rows="6" placeholder="Share your experience or support issue"></textarea>
+          <div class="btn-row"><button id="feedbackSubmitBtn" class="btn btn-primary" type="button">Send Feedback</button><a class="btn btn-secondary" href="mailto:support@cybershieldpro.local">Contact Support</a></div>
+          <div id="feedbackPageMessage" class="note">Support inbox is ready.</div>
+        </div>
+        <div class="list-card">
+          <h3>FAQ</h3>
+          <p><strong>Are scans real?</strong><br>They are smart frontend simulations designed to look and behave like a real cyber platform.</p>
+          <p><strong>Will my reports save?</strong><br>Your data is stored in browser local storage and reused across pages.</p>
+          <p><strong>How do I access admin?</strong><br>Use the fixed demo admin credentials from the admin login page.</p>
+          <div class="card-head" style="margin-top:18px;"><h3>Your Saved Feedback</h3></div>
+          <div id="feedbackHistory" class="list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/auth.js?v=20260403a"></script>
+  <script src="js/scanner.js?v=20260329k"></script>
+  <script src="js/fraud.js?v=20260329k"></script>
+  <script src="js/chart.js?v=20260329k"></script>
+  <script src="js/api.js?v=20260329k"></script>
+  <script src="js/app.js?v=20260403a"></script>
+</body>
+</html>
+
+
+
+

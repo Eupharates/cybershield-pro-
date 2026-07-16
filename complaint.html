@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app-pages.css?v=20260329k">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="CyberShield logo"><div><strong>CyberShield</strong><span>Pro+ Defense Suite</span></div></a>
+        <div class="nav-links"><a href="report.html">Report</a><a href="dashboard.html">Dashboard</a><a href="profile.html">Profile</a><a href="admin-dashboard.html">Admin</a></div>
+      </nav>
+    </header>
+    <main class="main container">
+      <section class="hero-card">
+        <p class="eyebrow">Module 5</p>
+        <h1>Cyber Crime Reporting System</h1>
+        <p class="lead">Log suspicious URLs or UPI IDs, describe the issue, and keep a local complaint trail for review and escalation.</p>
+      </section>
+      <section class="layout two-col" style="margin-top:18px;">
+        <div class="panel">
+          <label for="complaintTarget">URL / UPI</label>
+          <input id="complaintTarget" type="text" placeholder="Paste suspicious URL or UPI ID">
+          <label for="complaintDescription">Issue Description</label>
+          <textarea id="complaintDescription" rows="6" placeholder="Describe the suspicious behavior"></textarea>
+          <label for="complaintEmail">Email</label>
+          <input id="complaintEmail" type="email" placeholder="you@example.com">
+          <button id="complaintSubmitBtn" class="btn btn-primary" type="button">Report Online</button>
+          <div id="complaintPageMessage" class="note">No complaint submitted yet.</div>
+        </div>
+        <div class="list-card">
+          <h3>Offline Complaint Steps</h3>
+          <ol>
+            <li>Take screenshots of the website, UPI request, or message.</li>
+            <li>Save sender details, time, amount, and URLs.</li>
+            <li>Contact your bank or UPI provider immediately if money is involved.</li>
+            <li>Use the cyber crime portal or local cyber cell with your evidence.</li>
+          </ol>
+          <div class="card-head" style="margin-top:18px;"><h3>Your Recent Complaints</h3></div>
+          <div id="complaintHistory" class="list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/auth.js?v=20260403a"></script>
+  <script src="js/scanner.js?v=20260329k"></script>
+  <script src="js/fraud.js?v=20260329k"></script>
+  <script src="js/chart.js?v=20260329k"></script>
+  <script src="js/api.js?v=20260329k"></script>
+  <script src="js/app.js?v=20260403a"></script>
+</body>
+</html>
+
+
+
+

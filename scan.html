@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Scan - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app-pages.css?v=20260402c">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header"><nav class="navbar container"><a class="brand" href="index.html"><img src="assets/images/logo.png" alt="CyberShield logo"><div><strong>CyberShield</strong><span>Pro+ Defense Suite</span></div></a><div class="nav-links"><a href="index.html">Home</a><a href="features.html">Features</a><a href="support.html">Customer Support</a><a href="profile.html">Profile</a></div></nav></header>
+    <main class="main container">
+      <button class="back-link" data-fallback="features.html" type="button">< Back</button>
+      <section class="hero-card"><p class="eyebrow">Website Scan</p><h1>Website Vulnerability Scanner</h1><p class="lead">Analyze HTTPS, domain structure, suspicious keywords, fake-login indicators, and compare risk visually against your recent scan history.</p><div class="note">Estimated rule-based confidence: around 80% for common suspicious URL patterns. Real-world accuracy depends on the exact scam format.</div></section>
+      <section class="layout wide-narrow" style="margin-top:18px;">
+        <div class="feature-side-stack">
+          <div class="panel"><label for="scanUrlInput">Enter URL</label><input id="scanUrlInput" type="url" placeholder="https://example.com/login"><button id="runScanBtn" class="btn btn-primary" type="button">Run Website Scan</button><div class="note">Working: checks non-HTTPS links, shortened URLs, random or long paths, risky keywords, and fake-login indicators.</div></div>
+          <section id="scanComparisonPanel" class="feature-side-stack hidden">
+            <article class="chart-card">
+              <div class="card-head"><h3>Risk Comparison</h3></div>
+              <canvas id="scanComparisonChart" width="520" height="260"></canvas>
+            </article>
+            <article class="list-card">
+              <div class="card-head"><h3>Comparison Notes</h3></div>
+              <div id="scanComparisonNotes" class="list"></div>
+            </article>
+          </section>
+        </div>
+        <div id="featureResult" class="result-card"><p class="muted">Run the website scan to view the full interface output.</p></div>
+      </section>
+    </main>
+  </div>
+<script src="js/storage.js?v=20260402a"></script><script src="js/auth.js?v=20260403a"></script><script src="js/scanner.js?v=20260402a"></script><script src="js/fraud.js?v=20260402c"></script><script src="js/chart.js?v=20260402e"></script><script src="js/api.js?v=20260329k"></script><script src="js/app.js?v=20260403a"></script>
+</body>
+</html>
+
+

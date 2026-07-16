@@ -1,0 +1,342 @@
+html[data-theme='light'] {
+  --bg: #f6f1e8;
+  --panel: rgba(255, 252, 247, 0.94);
+  --panel-strong: rgba(255, 253, 250, 0.98);
+  --line: rgba(154, 118, 67, 0.2);
+  --text: #33271c;
+  --muted: #645646;
+  --cyan: #956c35;
+  --green: #5c7666;
+  --violet: #7b6654;
+  --yellow: #ae8646;
+  --red: #a65a4f;
+  --shadow: 0 24px 60px rgba(92, 72, 43, 0.1);
+}
+
+html[data-theme='light'] body {
+  background:
+    radial-gradient(circle at top left, rgba(164, 126, 69, 0.12), transparent 30%),
+    radial-gradient(circle at 84% 14%, rgba(109, 130, 116, 0.12), transparent 22%),
+    linear-gradient(180deg, #fbf7f0 0%, #f4ede2 45%, #efe5d8 100%);
+}
+
+html[data-theme='light'] body::before,
+html[data-theme='light'] .auth-page::after {
+  opacity: 0.08;
+}
+
+html[data-theme='light'] .site-header {
+  background: rgba(251, 247, 240, 0.88);
+  border-bottom-color: rgba(164, 126, 69, 0.12);
+}
+
+html[data-theme='light'] .hero-card,
+html[data-theme='light'] .section-card,
+html[data-theme='light'] .feature-tile,
+html[data-theme='light'] .panel,
+html[data-theme='light'] .metric,
+html[data-theme='light'] .list-card,
+html[data-theme='light'] .chart-card,
+html[data-theme='light'] .result-card,
+html[data-theme='light'] .auth-panel,
+html[data-theme='light'] .auth-box {
+  background: linear-gradient(180deg, rgba(255, 253, 249, 0.96), rgba(245, 239, 230, 0.9));
+  border-color: rgba(164, 126, 69, 0.14);
+  box-shadow: var(--shadow);
+}
+
+html[data-theme='light'] .metric,
+html[data-theme='light'] .item,
+html[data-theme='light'] .result-grid article,
+html[data-theme='light'] .action-card,
+html[data-theme='light'] .meter-card,
+html[data-theme='light'] .trend-category-badge,
+html[data-theme='light'] .keyword-chip,
+html[data-theme='light'] .history-pill,
+html[data-theme='light'] .feature-summary-card,
+html[data-theme='light'] .hub-card-face,
+html[data-theme='light'] .password-feedback-card,
+html[data-theme='light'] .security-settings-card,
+html[data-theme='light'] .admin-spotlight,
+html[data-theme='light'] .otp-feature-card {
+  background:
+    radial-gradient(circle at top right, rgba(164, 126, 69, 0.08), transparent 28%),
+    linear-gradient(180deg, rgba(255, 252, 247, 0.96), rgba(244, 237, 227, 0.92));
+  border-color: rgba(154, 118, 67, 0.14);
+  box-shadow: var(--shadow);
+}
+
+html[data-theme='light'] .hero-card::before,
+html[data-theme='light'] .panel::before,
+html[data-theme='light'] .metric::before,
+html[data-theme='light'] .list-card::before,
+html[data-theme='light'] .chart-card::before,
+html[data-theme='light'] .result-card::before,
+html[data-theme='light'] .auth-panel::before,
+html[data-theme='light'] .auth-box::before,
+html[data-theme='light'] .hub-card-face::before,
+html[data-theme='light'] .security-settings-card::before,
+html[data-theme='light'] .auth-security-card::before {
+  background: linear-gradient(120deg, rgba(154, 118, 67, 0.68), rgba(196, 164, 104, 0.52), rgba(92, 118, 102, 0.34));
+}
+
+html[data-theme='light'] .hero-card h1 {
+  background: linear-gradient(90deg, #8e6c39, #c4a264 48%, #6d8274);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html[data-theme='light'] .menu-toggle,
+html[data-theme='light'] .nav-logout-link,
+html[data-theme='light'] .nav-login,
+html[data-theme='light'] .theme-toggle-btn {
+  background: rgba(164, 126, 69, 0.08);
+  color: var(--cyan);
+}
+
+.theme-toggle-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 80;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 1px solid var(--line, rgba(24, 224, 255, 0.22));
+  border-radius: 999px;
+  background: var(--panel, rgba(10, 16, 32, 0.88));
+  color: var(--text, #e2ecff);
+  box-shadow: var(--shadow, 0 24px 70px rgba(0, 0, 0, 0.38));
+  backdrop-filter: blur(14px);
+  cursor: pointer;
+}
+
+.theme-toggle-btn:hover {
+  transform: translateY(-1px);
+}
+
+.nav-links .theme-toggle-btn {
+  position: static;
+  right: auto;
+  bottom: auto;
+  min-height: 38px;
+  padding: 0 14px;
+  box-shadow: 0 0 18px rgba(164, 126, 69, 0.12);
+}
+
+html[data-theme='light'] .nav-links {
+  background: rgba(252, 248, 241, 0.96);
+  border-color: rgba(164, 126, 69, 0.14);
+}
+
+html[data-theme='light'] .chart-detail-panel,
+html[data-theme='light'] .trend-library,
+html[data-theme='light'] .keyword-panel,
+html[data-theme='light'] .action-panel {
+  background:
+    radial-gradient(circle at top right, rgba(164, 126, 69, 0.1), transparent 28%),
+    linear-gradient(180deg, rgba(255, 252, 247, 0.95), rgba(245, 239, 230, 0.92));
+  border-color: rgba(164, 126, 69, 0.16);
+  box-shadow: var(--shadow);
+}
+
+html[data-theme='light'] .chart-detail-main,
+html[data-theme='light'] .chart-detail-meta article,
+html[data-theme='light'] .note,
+html[data-theme='light'] .trend-chip-card,
+html[data-theme='light'] .chart-fallback-row,
+html[data-theme='light'] .chart-fallback-empty,
+html[data-theme='light'] .combo-banner {
+  background: rgba(255, 251, 245, 0.84);
+  border-color: rgba(164, 126, 69, 0.12);
+}
+
+html[data-theme='light'] .chart-tooltip {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(164, 126, 69, 0.14);
+  color: var(--text);
+  box-shadow: 0 18px 45px rgba(92, 72, 43, 0.16);
+}
+
+html[data-theme='light'] .auth-box label,
+html[data-theme='light'] label,
+html[data-theme='light'] .panel-copy,
+html[data-theme='light'] .feature-list li,
+html[data-theme='light'] .auth-subtitle,
+html[data-theme='light'] .helper-card,
+html[data-theme='light'] .auth-security-copy p,
+html[data-theme='light'] .auth-links,
+html[data-theme='light'] .auth-brand span {
+  color: var(--muted);
+}
+
+html[data-theme='light'] .auth-box h2,
+html[data-theme='light'] h3,
+html[data-theme='light'] strong,
+html[data-theme='light'] .auth-brand,
+html[data-theme='light'] .auth-security-copy h3,
+html[data-theme='light'] .panel-title,
+html[data-theme='light'] .history-label,
+html[data-theme='light'] .combo-banner p {
+  color: var(--text);
+}
+
+html[data-theme='light'] p,
+html[data-theme='light'] li,
+html[data-theme='light'] small,
+html[data-theme='light'] .lead,
+html[data-theme='light'] .muted,
+html[data-theme='light'] .metric span,
+html[data-theme='light'] .chart-detail-main small,
+html[data-theme='light'] .chart-detail-meta span,
+html[data-theme='light'] .meter-head span,
+html[data-theme='light'] .chart-subtitle,
+html[data-theme='light'] .admin-spotlight p,
+html[data-theme='light'] .hub-card-front p,
+html[data-theme='light'] .hub-card-back p {
+  color: var(--muted);
+}
+
+html[data-theme='light'] a,
+html[data-theme='light'] .nav-links a,
+html[data-theme='light'] .auth-box a,
+html[data-theme='light'] .helper-card a,
+html[data-theme='light'] .back-link,
+html[data-theme='light'] .tab-button,
+html[data-theme='light'] .chart-badge {
+  color: var(--cyan);
+}
+
+html[data-theme='light'] .auth-box button,
+html[data-theme='light'] .auth-button,
+html[data-theme='light'] .auth-home-link {
+  background: linear-gradient(90deg, #9a7440, #c7a86d);
+  color: #fffaf2;
+  box-shadow: 0 12px 30px rgba(154, 116, 64, 0.18);
+}
+
+html[data-theme='light'] .auth-box button:disabled,
+html[data-theme='light'] .auth-button:disabled {
+  background: linear-gradient(90deg, rgba(154, 116, 64, 0.22), rgba(199, 168, 109, 0.22));
+  color: rgba(47, 36, 24, 0.56);
+}
+
+html[data-theme='light'] .helper-card,
+html[data-theme='light'] .auth-security-card,
+html[data-theme='light'] .reset-link-preview {
+  background: rgba(255, 251, 245, 0.92);
+  border-color: rgba(164, 126, 69, 0.14);
+}
+
+html[data-theme='light'] .auth-security-card {
+  background:
+    radial-gradient(circle at top left, rgba(164, 126, 69, 0.08), transparent 28%),
+    radial-gradient(circle at 82% 18%, rgba(109, 130, 116, 0.1), transparent 22%),
+    linear-gradient(180deg, rgba(255, 253, 248, 0.96), rgba(243, 236, 226, 0.92));
+}
+
+html[data-theme='light'] .auth-security-card::before {
+  background: linear-gradient(120deg, rgba(164, 126, 69, 0.78), rgba(199, 168, 109, 0.64), rgba(109, 130, 116, 0.42));
+}
+
+html[data-theme='light'] .auth-security-icon {
+  border-color: rgba(164, 126, 69, 0.18);
+  box-shadow: 0 0 24px rgba(164, 126, 69, 0.14);
+}
+
+html[data-theme='light'] input,
+html[data-theme='light'] textarea,
+html[data-theme='light'] select,
+html[data-theme='light'] .auth-box input,
+html[data-theme='light'] .auth-box select {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(164, 126, 69, 0.16);
+  color: var(--text);
+}
+
+html[data-theme='light'] input[readonly] {
+  background: linear-gradient(180deg, rgba(251, 247, 240, 0.98), rgba(242, 234, 222, 0.94));
+  border-color: rgba(164, 126, 69, 0.18);
+  color: var(--text);
+}
+
+html[data-theme='light'] select option {
+  background: #fbf6ef;
+  color: var(--text);
+}
+
+html[data-theme='light'] input::placeholder,
+html[data-theme='light'] textarea::placeholder {
+  color: rgba(100, 86, 70, 0.74);
+}
+
+html[data-theme='light'] .btn-primary,
+html[data-theme='light'] .tab-button.active {
+  background: linear-gradient(90deg, #a17742, #d0b07a);
+  color: #fffaf2;
+  box-shadow: 0 10px 26px rgba(154, 116, 64, 0.16);
+}
+
+html[data-theme='light'] .btn-secondary,
+html[data-theme='light'] .back-link,
+html[data-theme='light'] .tab-button,
+html[data-theme='light'] .nav-logout-link {
+  background: rgba(164, 126, 69, 0.08);
+  border-color: rgba(154, 118, 67, 0.24);
+  color: var(--cyan);
+}
+
+html[data-theme='light'] .safe,
+html[data-theme='light'] .trend-category-badge.safe,
+html[data-theme='light'] .keyword-chip.safe,
+html[data-theme='light'] .history-pill.safe {
+  background: rgba(92, 118, 102, 0.12);
+  color: #456252;
+  border-color: rgba(92, 118, 102, 0.18);
+}
+
+html[data-theme='light'] .suspicious,
+html[data-theme='light'] .trend-category-badge.suspicious,
+html[data-theme='light'] .keyword-chip.suspicious,
+html[data-theme='light'] .history-pill.suspicious {
+  background: rgba(174, 134, 70, 0.12);
+  color: #8d6730;
+  border-color: rgba(174, 134, 70, 0.18);
+}
+
+html[data-theme='light'] .dangerous,
+html[data-theme='light'] .trend-category-badge.dangerous,
+html[data-theme='light'] .keyword-chip.dangerous,
+html[data-theme='light'] .history-pill.dangerous {
+  background: rgba(166, 90, 79, 0.12);
+  color: #8f4c44;
+  border-color: rgba(166, 90, 79, 0.2);
+}
+
+html[data-theme='light'] .warning-banner,
+html[data-theme='light'] .admin-note,
+html[data-theme='light'] .otp-hero-badge {
+  background: rgba(166, 90, 79, 0.08);
+  border-color: rgba(166, 90, 79, 0.16);
+  color: #8f4c44;
+}
+
+html[data-theme='light'] canvas {
+  background: rgba(149, 108, 53, 0.04);
+}
+
+html[data-theme='light'] .chart-card:hover,
+html[data-theme='light'] .feature-summary-card:hover,
+html[data-theme='light'] .hub-card:hover .hub-card-front {
+  box-shadow: 0 20px 46px rgba(154, 118, 67, 0.14);
+}
+
+html[data-theme='light'] .chart-card.is-active {
+  box-shadow: 0 24px 56px rgba(154, 118, 67, 0.16), 0 0 0 1px rgba(154, 118, 67, 0.18) inset;
+  border-color: rgba(154, 118, 67, 0.28);
+}
+
+html[data-theme='light'] .chart-card.is-active::after {
+  background: rgba(149, 108, 53, 0.08);
+  border-color: rgba(149, 108, 53, 0.18);
+  color: var(--cyan);
+}

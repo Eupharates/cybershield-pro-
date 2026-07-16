@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Profile - CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app-pages.css?v=20260329k">
+</head>
+<body>
+  <div class="page-shell" id="profilePage">
+    <header class="site-header"><nav class="navbar container"><a class="brand" href="index.html"><img src="assets/images/logo.png" alt="CyberShield logo"><div><strong>CyberShield</strong><span>Pro+ Defense Suite</span></div></a><div class="nav-links"><a href="index.html">Home</a><a href="features.html">Features</a><a href="support.html">Customer Support</a><a href="profile.html">Profile</a></div></nav></header>
+    <main class="main container">
+      <button class="back-link" data-fallback="features.html" type="button">< Back</button>
+      <section class="hero-card"><p class="eyebrow">Profile</p><h1>User Account Details</h1><p class="lead">View account details, feedback, complaints, and feature history from one profile page.</p></section>
+      <div class="metric-grid"><article class="metric"><span>Name</span><strong id="profileName">Guest</strong></article><article class="metric"><span>Email</span><strong id="profileEmail">guest@local</strong></article><article class="metric"><span>Total Searches</span><strong id="profileSearchCount">0</strong></article><article class="metric"><span>Complaints / Feedback</span><strong><span id="profileComplaintCount">0</span> / <span id="profileFeedbackCount">0</span></strong></article><article class="metric"><span>Account Created</span><strong id="profileCreatedAt">Not available</strong></article></div>
+      <section class="layout two-col"><div class="list-card profile-history-card"><div class="card-head"><h3>User Search History</h3></div><div id="profileHistory" class="list profile-history-list"></div></div><div class="feature-side-stack"><div class="list-card"><div class="card-head"><h3>User Complaints</h3></div><div id="profileComplaints" class="list"></div></div><div class="list-card"><div class="card-head"><h3>User Feedback</h3></div><div id="profileFeedback" class="list"></div></div></div></section>
+      <section class="layout two-col" style="margin-top:18px;"><div class="panel"><label for="complaintTarget">Complaint Target</label><input id="complaintTarget" type="text" placeholder="URL, UPI, or email sender"><label for="complaintDescription">Complaint Description</label><textarea id="complaintDescription" rows="5" placeholder="Describe the issue"></textarea><label for="complaintEmail">Email</label><input id="complaintEmail" type="email" placeholder="you@example.com"><button id="complaintSubmitBtn" class="btn btn-primary" type="button">Submit Complaint</button><div id="complaintPageMessage" class="note">Complaint form ready.</div></div><div class="panel"><label for="supportName">Feedback Name</label><input id="supportName" type="text" placeholder="Your name"><label for="supportMessage">Feedback Message</label><textarea id="supportMessage" rows="5" placeholder="Share feedback or account issue"></textarea><button id="supportSubmitBtn" class="btn btn-primary" type="button">Submit Feedback</button><div id="supportMessageBox" class="note">Feedback form ready.</div></div></section>
+    </main>
+  </div>
+  <script src="js/auth.js?v=20260403a"></script><script src="js/scanner.js?v=20260329k"></script><script src="js/fraud.js?v=20260402c"></script><script src="js/chart.js?v=20260402e"></script><script src="js/api.js?v=20260329k"></script><script src="js/app.js?v=20260403a"></script>
+</body>
+</html>
+
+

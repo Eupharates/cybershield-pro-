@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1324" height="1192" viewBox="0 0 1324 1192">
+  <rect x="0" y="0" width="1324" height="1192" fill="#ffffff"/>
+
+  <text x="45" y="60" font-family="Times New Roman, serif" font-size="28" font-weight="700" fill="#111111">➢ ADMIN USECASE DIAGRAM</text>
+
+  <!-- Actor -->
+  <g transform="translate(58 258)">
+    <circle cx="138" cy="118" r="53" fill="#ffffff" stroke="#111111" stroke-width="4.2"/>
+    <path d="M91 111c2-48 35-78 81-78 41 0 71 26 77 69-16-18-38-29-61-31-25-2-51 5-72 22-8 7-16 12-25 18z" fill="#111111"/>
+    <circle cx="128" cy="122" r="4.4" fill="#111111"/>
+    <circle cx="168" cy="122" r="4.4" fill="#111111"/>
+    <path d="M138 149c9 9 22 12 35 8 6-2 12-5 16-11" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M123 95c8-6 18-9 28-8" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M180 95c7 0 14 2 20 7" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M89 281c17-44 52-72 103-72 55 0 95 29 108 86l11 55c6 28-13 52-42 52h-19v287H58V402H42c-32 0-50-27-41-56l14-47c14-49 39-80 74-99z" fill="#ffffff" stroke="#111111" stroke-width="4.2" stroke-linejoin="round"/>
+    <path d="M76 326c18 18 40 27 68 29 32 2 64-8 94-31" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M102 330l55 38" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M228 318l-71 50" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M157 367l0 322" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M93 420c30 19 60 24 91 14 22-8 41-21 58-39" fill="none" stroke="#111111" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M109 690l-20 184c-4 33 18 63 50 70l10 2 36-256z" fill="#111111"/>
+    <path d="M218 690l22 184c4 31-14 60-43 69l-12 3-29-256z" fill="#111111"/>
+    <path d="M90 945c20-7 41-8 60-4 14 3 26 12 32 27-43 12-74 13-101 2-12-5-8-20 9-25z" fill="#111111"/>
+    <path d="M177 948c23-8 47-9 69-3 17 4 31 15 38 32-49 10-85 9-117-6-11-5-7-19 10-23z" fill="#111111"/>
+  </g>
+
+  <!-- Use case boxes -->
+  <rect x="685" y="150" width="570" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="970" y="182" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">Admin Login</text>
+
+  <rect x="695" y="232" width="560" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="975" y="264" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">Open Admin Dashboard</text>
+
+  <rect x="685" y="314" width="570" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="970" y="346" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Total Users</text>
+
+  <rect x="703" y="396" width="552" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="979" y="428" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Total Scans</text>
+
+  <rect x="685" y="478" width="570" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="970" y="510" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Account Details</text>
+
+  <rect x="697" y="560" width="558" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="976" y="592" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">Monitor Website Activities</text>
+
+  <rect x="685" y="642" width="570" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="970" y="674" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Login Events</text>
+
+  <rect x="701" y="724" width="554" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="978" y="756" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Activity Logs</text>
+
+  <rect x="685" y="806" width="570" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="970" y="838" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Recent Complaints</text>
+
+  <rect x="699" y="888" width="556" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="977" y="920" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">View Feedback / Support Requests</text>
+
+  <rect x="685" y="970" width="570" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="970" y="1002" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">Analyze Charts and Trends</text>
+
+  <rect x="703" y="1052" width="552" height="64" fill="#ffffff" stroke="#15274f" stroke-width="3.4"/>
+  <text x="979" y="1084" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#111111" text-anchor="middle" dominant-baseline="middle">Admin Logout</text>
+
+  <!-- Diagonal connectors with separate arrowheads for Word compatibility -->
+  <line x1="302" y1="318" x2="637" y2="185" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="645,182 633,179 637,190" fill="#4d8fe8"/>
+
+  <line x1="290" y1="379" x2="647" y2="267" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="655,264 643,262 647,272" fill="#4d8fe8"/>
+
+  <line x1="294" y1="442" x2="637" y2="349" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="645,346 633,344 637,354" fill="#4d8fe8"/>
+
+  <line x1="304" y1="497" x2="655" y2="431" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="663,428 651,426 655,436" fill="#4d8fe8"/>
+
+  <line x1="318" y1="545" x2="637" y2="513" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="645,510 633,507 637,518" fill="#4d8fe8"/>
+
+  <line x1="302" y1="600" x2="649" y2="595" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="657,592 645,589 649,600" fill="#4d8fe8"/>
+
+  <line x1="300" y1="649" x2="637" y2="677" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="645,674 634,670 637,681" fill="#4d8fe8"/>
+
+  <line x1="312" y1="690" x2="653" y2="759" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="661,756 650,752 653,763" fill="#4d8fe8"/>
+
+  <line x1="318" y1="739" x2="637" y2="841" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="645,838 634,834 637,845" fill="#4d8fe8"/>
+
+  <line x1="312" y1="796" x2="651" y2="923" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="659,920 648,916 651,927" fill="#4d8fe8"/>
+
+  <line x1="301" y1="856" x2="637" y2="1005" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="645,1002 635,997 637,1008" fill="#4d8fe8"/>
+
+  <line x1="290" y1="913" x2="655" y2="1087" stroke="#4d8fe8" stroke-width="2.4"/>
+  <polygon points="663,1084 653,1079 655,1090" fill="#4d8fe8"/>
+</svg>

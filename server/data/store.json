@@ -1,0 +1,1657 @@
+{
+  "users": [
+    {
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "password": "Test@12345",
+      "createdAt": "2026-03-29T11:39:52.487Z"
+    },
+    {
+      "name": "Nibraz Fathima",
+      "email": "nibrazfathima25@gmail.com",
+      "password": "Nibraz",
+      "createdAt": "2026-03-29T13:25:39.832Z"
+    }
+  ],
+  "searches": [
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://amazon.com",
+      "hostname": "amazon.com",
+      "summary": "amazon.com",
+      "score": 25,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "confidence": "Higher structural confidence",
+      "comboSignals": [],
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details."
+      ],
+      "createdAt": "2026-04-02T07:30:10.155Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://amazon.in",
+      "hostname": "amazon.in",
+      "summary": "amazon.in",
+      "score": 40,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "comboSignals": [
+        "Deceptive Host Pattern"
+      ],
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted.",
+        "A trusted brand name appears inside an unverified domain pattern, which is a common phishing tactic."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-04-02T07:29:53.685Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://google.com",
+      "hostname": "google.com",
+      "summary": "google.com",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "confidence": "Higher structural confidence",
+      "comboSignals": [],
+      "issues": [],
+      "suggestions": [
+        "No strong structural red flags were detected, but you should still verify the brand and page behavior."
+      ],
+      "createdAt": "2026-03-29T16:44:13.925Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://amazon.com",
+      "hostname": "amazon.com",
+      "summary": "amazon.com",
+      "score": 25,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "confidence": "Higher structural confidence",
+      "comboSignals": [],
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details."
+      ],
+      "createdAt": "2026-03-29T16:31:10.363Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "sharma.vijay@okicici",
+      "summary": "sharma.vijay@okicici",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "No strong scam signals were detected, but still verify the sender before paying or approving anything."
+      ],
+      "createdAt": "2026-03-29T15:54:01.991Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "zomato.care@okaxis.",
+      "summary": "zomato.care@okaxis.",
+      "score": 36,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "issues": [
+        "Suspicious payment keywords detected: cashback.",
+        "The message may be tricking you into paying money to receive money."
+      ],
+      "suggestions": [
+        "Do not click links or approve collect requests without verifying the sender from an official channel.",
+        "Never share OTPs, UPI PINs, or remote access permissions.",
+        "If the message claims money is waiting for you, open your official UPI app directly and verify there."
+      ],
+      "createdAt": "2026-03-29T15:53:30.532Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "npci.support@upi",
+      "summary": "npci.support@upi",
+      "score": 30,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Suspicious payment keywords detected: verify, blocked.",
+        "The sender language imitates support or bank teams while creating panic."
+      ],
+      "suggestions": [
+        "Do not click links or approve collect requests without verifying the sender from an official channel.",
+        "Never share OTPs, UPI PINs, or remote access permissions.",
+        "If the message claims money is waiting for you, open your official UPI app directly and verify there."
+      ],
+      "createdAt": "2026-03-29T15:52:52.830Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://pentest-ground.com/",
+      "hostname": "pentest-ground.com",
+      "summary": "pentest-ground.com",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T15:50:34.969Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://google-gruyere.appspot.com/",
+      "hostname": "google-gruyere.appspot.com",
+      "summary": "google-gruyere.appspot.com",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T15:50:07.500Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://demo.owasp-juice.shop/",
+      "hostname": "demo.owasp-juice.shop",
+      "summary": "demo.owasp-juice.shop",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T15:49:56.340Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://altoro.testfire.net/",
+      "hostname": "altoro.testfire.net",
+      "summary": "altoro.testfire.net",
+      "score": 60,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted.",
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details.",
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T15:49:40.585Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://testphp.vulnweb.com/",
+      "hostname": "testphp.vulnweb.com",
+      "summary": "testphp.vulnweb.com",
+      "score": 60,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted.",
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details.",
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T15:49:29.697Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://www.vulnweb.com/",
+      "hostname": "www.vulnweb.com",
+      "summary": "www.vulnweb.com",
+      "score": 60,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted.",
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details.",
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T15:49:17.326Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "Netflix (info@mailer.netflix.com)",
+      "summary": "Coming Soon: New movies and shows for you",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T15:39:54.126Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "[CEO's Name] (ceo.office@company-internal-mail.com)",
+      "summary": "Quick request",
+      "score": 18,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "The email requests unusual payment or remote-access actions."
+      ],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T15:38:47.206Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "Quickbooks Billing (invoices@quick-books-pay.com)",
+      "summary": "Invoice #78391 — Immediate attention required",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T15:35:42.322Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "Bank of America Security Team (support@bank-security-alert.net)",
+      "summary": "Immediate Action Required: Your account has been flagged!",
+      "score": 78,
+      "status": {
+        "label": "Dangerous",
+        "className": "dangerous"
+      },
+      "issues": [
+        "Email uses urgent or manipulative wording.",
+        "Email contains suspicious login or shortened-link phrasing.",
+        "Email asks for sensitive credentials or financial data.",
+        "The email uses generic greetings instead of identifying you properly."
+      ],
+      "suggestions": [
+        "Do not click links in the email. Visit the official website manually instead.",
+        "Verify the sender domain carefully before responding.",
+        "Do not open attachments or enable macros unless the sender is independently verified."
+      ],
+      "createdAt": "2026-03-29T15:34:41.706Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery.com",
+      "summary": "lottery won",
+      "score": 15,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Sender address format looks invalid."
+      ],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T15:20:31.468Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "Email content only",
+      "summary": "Email fraud inspection",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T15:19:46.912Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery@.com",
+      "summary": "congratulations you won",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T14:52:39.302Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery@gmil.com",
+      "summary": "congratulations you won lottery",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T14:38:06.582Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery@gmail.com",
+      "summary": "congratulations you won lottery",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T14:37:47.637Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery@gmail.com",
+      "summary": "you won lottery",
+      "score": 18,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Email asks for sensitive credentials or financial data."
+      ],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T14:27:17.017Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery@gmail.com",
+      "summary": "you won lottery",
+      "score": 18,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Email asks for sensitive credentials or financial data."
+      ],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T14:27:04.065Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "bank@gmail.com",
+      "summary": "account login required",
+      "score": 36,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "issues": [
+        "The sender uses a free email domain while pretending to be an official service.",
+        "Email asks for sensitive credentials or financial data."
+      ],
+      "suggestions": [
+        "Do not click links in the email. Visit the official website manually instead.",
+        "Verify the sender domain carefully before responding.",
+        "Do not open attachments or enable macros unless the sender is independently verified."
+      ],
+      "createdAt": "2026-03-29T14:25:22.413Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "lottery@gmail.com",
+      "summary": "you won lottery",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "The email looks lower-risk, but still verify the sender before sharing any data."
+      ],
+      "createdAt": "2026-03-29T14:16:25.924Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "USA@123",
+      "summary": "USA@123",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "No strong scam signals were detected, but still verify the sender before paying or approving anything."
+      ],
+      "createdAt": "2026-03-29T14:14:41.586Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "USA@123",
+      "summary": "USA@123",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "No strong scam signals were detected, but still verify the sender before paying or approving anything."
+      ],
+      "createdAt": "2026-03-29T14:14:40.880Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "USA@123",
+      "summary": "USA@123",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "No strong scam signals were detected, but still verify the sender before paying or approving anything."
+      ],
+      "createdAt": "2026-03-29T14:14:37.125Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "USA@123",
+      "summary": "USA@123",
+      "score": 8,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Suspicious payment keywords detected: lottery."
+      ],
+      "suggestions": [
+        "Do not click links or approve collect requests without verifying the sender from an official channel.",
+        "Never share OTPs, UPI PINs, or remote access permissions.",
+        "If the message claims money is waiting for you, open your official UPI app directly and verify there."
+      ],
+      "createdAt": "2026-03-29T14:14:07.996Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "USA@123",
+      "summary": "USA@123",
+      "score": 8,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Suspicious payment keywords detected: lottery."
+      ],
+      "suggestions": [
+        "Do not click links or approve collect requests without verifying the sender from an official channel.",
+        "Never share OTPs, UPI PINs, or remote access permissions.",
+        "If the message claims money is waiting for you, open your official UPI app directly and verify there."
+      ],
+      "createdAt": "2026-03-29T14:13:54.097Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://https:/onlinetransfermoney",
+      "hostname": "https",
+      "summary": "https",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T14:13:04.998Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "abc@321",
+      "summary": "abc@321",
+      "score": 8,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Suspicious payment keywords detected: lottery."
+      ],
+      "suggestions": [
+        "Do not click links or approve collect requests without verifying the sender from an official channel.",
+        "Never share OTPs, UPI PINs, or remote access permissions.",
+        "If the message claims money is waiting for you, open your official UPI app directly and verify there."
+      ],
+      "createdAt": "2026-03-29T13:45:40.359Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "abc@321",
+      "summary": "abc@321",
+      "score": 8,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [
+        "Suspicious payment keywords detected: lottery."
+      ],
+      "suggestions": [
+        "Do not click links or approve collect requests without verifying the sender from an official channel.",
+        "Never share OTPs, UPI PINs, or remote access permissions.",
+        "If the message claims money is waiting for you, open your official UPI app directly and verify there."
+      ],
+      "createdAt": "2026-03-29T13:45:25.492Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "abc@321",
+      "summary": "abc@321",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "No strong scam signals were detected, but still verify the sender before paying or approving anything."
+      ],
+      "createdAt": "2026-03-29T13:44:59.161Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://https:/onlinemoneytransfer.com",
+      "hostname": "https",
+      "summary": "https",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T13:44:00.615Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "payment",
+      "featureLabel": "Payment Identification",
+      "type": "payment",
+      "target": "us@232",
+      "summary": "us@232",
+      "score": 0,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "issues": [],
+      "suggestions": [
+        "No strong scam signals were detected, but still verify the sender before paying or approving anything."
+      ],
+      "createdAt": "2026-03-29T13:27:39.838Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://https:/onlineressortbooking",
+      "hostname": "https",
+      "summary": "https",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T13:26:07.802Z",
+      "userEmail": "nibrazfathima25@gmail.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://welcome.com",
+      "hostname": "welcome.com",
+      "summary": "welcome.com",
+      "score": 35,
+      "status": {
+        "label": "Suspicious",
+        "className": "suspicious"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials."
+      ],
+      "createdAt": "2026-03-29T11:53:03.623Z",
+      "userEmail": "testuser@example.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "https://welcome.com",
+      "hostname": "welcome.com",
+      "summary": "welcome.com",
+      "score": 30,
+      "status": {
+        "label": "Safe",
+        "className": "safe"
+      },
+      "confidence": "Limited confidence without live reputation",
+      "issues": [
+        "This domain was not verified against a live reputation or allowlist source, so it cannot be treated as fully trusted."
+      ],
+      "suggestions": [
+        "Treat unknown domains carefully until a live reputation service or manual brand verification confirms them."
+      ],
+      "createdAt": "2026-03-29T11:52:42.025Z",
+      "userEmail": "testuser@example.com"
+    },
+    {
+      "feature": "emailFraud",
+      "featureLabel": "Email Fraud Detection",
+      "type": "email-fraud",
+      "target": "billing-secure@gmail.com",
+      "summary": "Urgent verify account",
+      "score": 88,
+      "status": {
+        "label": "Dangerous",
+        "className": "dangerous"
+      },
+      "issues": [
+        "Email uses urgent or manipulative wording.",
+        "Email contains suspicious login or shortened-link phrasing.",
+        "The sender uses a free email domain while pretending to be an official service.",
+        "Sender name looks spoofed or misleading."
+      ],
+      "suggestions": [
+        "Do not click links in the email. Visit the official website manually instead.",
+        "Verify the sender domain carefully before responding.",
+        "Do not open attachments or enable macros unless the sender is independently verified."
+      ],
+      "createdAt": "2026-03-29T11:43:21.867Z",
+      "userEmail": "testuser@example.com"
+    },
+    {
+      "feature": "scan",
+      "featureLabel": "Website Scan",
+      "type": "website",
+      "target": "http://secure-login-bonus.example.com/verify?token=1",
+      "hostname": "secure-login-bonus.example.com",
+      "summary": "secure-login-bonus.example.com",
+      "score": 100,
+      "status": {
+        "label": "Dangerous",
+        "className": "dangerous"
+      },
+      "issues": [
+        "HTTPS is missing, so the connection may not be encrypted.",
+        "Suspicious keywords detected: login, verify, secure, bonus.",
+        "The domain pattern looks unusually complex and could be phishing.",
+        "The page path asks for sensitive account or payment actions.",
+        "The URL contains redirect or token-style parameters that deserve extra caution.",
+        "The URL uses trust-building wording alongside credential prompts.",
+        "The URL mixes login language with urgent or promotional wording.",
+        "The link mixes financial or login requests with promotional bait."
+      ],
+      "suggestions": [
+        "Prefer websites with HTTPS before entering passwords or payment details.",
+        "Verify whether the site is pressuring you for a login, bank, or KYC action.",
+        "Open the official website manually instead of trusting links from messages or emails.",
+        "Check whether the domain exactly matches the real brand before entering any credentials.",
+        "Avoid logging in, downloading files, or making payments on this page until it is independently verified."
+      ],
+      "createdAt": "2026-03-29T11:43:21.773Z",
+      "userEmail": "testuser@example.com"
+    }
+  ],
+  "complaints": [
+    {
+      "target": "bheem.verify@okicici,",
+      "description": "i don't have account in that bank",
+      "email": "nibrazfathima25@gmail.com",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:58:47.569Z"
+    },
+    {
+      "target": "bheem.verify@okicici,",
+      "description": "i don't have account in that bank",
+      "email": "nibrazfathima25@gmail.com",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:58:47.496Z"
+    },
+    {
+      "target": "bheem.verify@okicici,",
+      "description": "i don't have account in that bank",
+      "email": "nibrazfathima25@gmail.com",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:58:46.756Z"
+    },
+    {
+      "target": "bheem.verify@okicici,",
+      "description": "i don't have account in that bank",
+      "email": "nibrazfathima25@gmail.com",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:58:46.663Z"
+    },
+    {
+      "target": "bheem.verify@okicici,",
+      "description": "i don't have account in that bank",
+      "email": "nibrazfathima25@gmail.com",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:58:45.614Z"
+    },
+    {
+      "target": "bheem.verify@okicici,",
+      "description": "i don't have account in that bank",
+      "email": "nibrazfathima25@gmail.com",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:58:41.603Z"
+    },
+    {
+      "target": "https://fake-bank-login.example",
+      "description": "Suspicious login prompt",
+      "email": "testuser@example.com",
+      "userEmail": "testuser@example.com",
+      "createdAt": "2026-03-29T11:42:10.123Z"
+    }
+  ],
+  "feedback": [
+    {
+      "name": "Nibraz Fathima",
+      "text": "good",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:59:11.201Z"
+    },
+    {
+      "name": "Test User",
+      "text": "Need better scam detail output",
+      "userEmail": "testuser@example.com",
+      "createdAt": "2026-03-29T11:42:10.212Z"
+    }
+  ],
+  "loginEvents": [
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-04-02T07:47:57.283Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-04-02T07:47:35.412Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-04-02T07:28:12.954Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T16:43:37.793Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T16:30:44.883Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T15:46:57.272Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T14:12:05.831Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T13:44:22.086Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T13:43:28.552Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T13:26:57.045Z",
+      "mode": "login"
+    },
+    {
+      "email": "nibrazfathima25@gmail.com",
+      "createdAt": "2026-03-29T13:25:39.832Z",
+      "mode": "signup"
+    },
+    {
+      "email": "testuser@example.com",
+      "createdAt": "2026-03-29T11:39:52.659Z",
+      "mode": "login"
+    },
+    {
+      "email": "testuser@example.com",
+      "createdAt": "2026-03-29T11:39:52.489Z",
+      "mode": "signup"
+    }
+  ],
+  "activityLog": [
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-04-02T07:47:57.284Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-04-02T07:47:35.412Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "http://amazon.com",
+        "score": 25
+      },
+      "createdAt": "2026-04-02T07:30:10.162Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "http://amazon.in",
+        "score": 40
+      },
+      "createdAt": "2026-04-02T07:29:53.692Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-04-02T07:28:12.958Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://google.com",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T16:44:13.930Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T16:43:37.793Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "http://amazon.com",
+        "score": 25
+      },
+      "createdAt": "2026-03-29T16:31:10.364Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T16:30:44.883Z"
+    },
+    {
+      "type": "feedback",
+      "detail": "Feedback submitted by Nibraz Fathima",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T15:59:11.201Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for bheem.verify@okicici,",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bheem.verify@okicici,"
+      },
+      "createdAt": "2026-03-29T15:58:47.570Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for bheem.verify@okicici,",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bheem.verify@okicici,"
+      },
+      "createdAt": "2026-03-29T15:58:47.496Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for bheem.verify@okicici,",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bheem.verify@okicici,"
+      },
+      "createdAt": "2026-03-29T15:58:46.756Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for bheem.verify@okicici,",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bheem.verify@okicici,"
+      },
+      "createdAt": "2026-03-29T15:58:46.663Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for bheem.verify@okicici,",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bheem.verify@okicici,"
+      },
+      "createdAt": "2026-03-29T15:58:45.614Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for bheem.verify@okicici,",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bheem.verify@okicici,"
+      },
+      "createdAt": "2026-03-29T15:58:41.603Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "sharma.vijay@okicici",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T15:54:01.993Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "zomato.care@okaxis.",
+        "score": 36
+      },
+      "createdAt": "2026-03-29T15:53:30.534Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "npci.support@upi",
+        "score": 30
+      },
+      "createdAt": "2026-03-29T15:52:52.832Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://pentest-ground.com/",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T15:50:34.972Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://google-gruyere.appspot.com/",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T15:50:07.501Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://demo.owasp-juice.shop/",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T15:49:56.342Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "http://altoro.testfire.net/",
+        "score": 60
+      },
+      "createdAt": "2026-03-29T15:49:40.587Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "http://testphp.vulnweb.com/",
+        "score": 60
+      },
+      "createdAt": "2026-03-29T15:49:29.698Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "http://www.vulnweb.com/",
+        "score": 60
+      },
+      "createdAt": "2026-03-29T15:49:17.328Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T15:46:57.272Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "Netflix (info@mailer.netflix.com)",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T15:39:54.128Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "[CEO's Name] (ceo.office@company-internal-mail.com)",
+        "score": 18
+      },
+      "createdAt": "2026-03-29T15:38:47.238Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "Quickbooks Billing (invoices@quick-books-pay.com)",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T15:35:42.323Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "Bank of America Security Team (support@bank-security-alert.net)",
+        "score": 78
+      },
+      "createdAt": "2026-03-29T15:34:41.707Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery.com",
+        "score": 15
+      },
+      "createdAt": "2026-03-29T15:20:31.469Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "Email content only",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T15:19:46.913Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery@.com",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:52:39.311Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery@gmil.com",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:38:06.583Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery@gmail.com",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:37:47.638Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery@gmail.com",
+        "score": 18
+      },
+      "createdAt": "2026-03-29T14:27:17.018Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery@gmail.com",
+        "score": 18
+      },
+      "createdAt": "2026-03-29T14:27:04.066Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "bank@gmail.com",
+        "score": 36
+      },
+      "createdAt": "2026-03-29T14:25:22.414Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "lottery@gmail.com",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:16:25.925Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "USA@123",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:14:41.591Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "USA@123",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:14:40.885Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "USA@123",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T14:14:37.132Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "USA@123",
+        "score": 8
+      },
+      "createdAt": "2026-03-29T14:14:07.997Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "USA@123",
+        "score": 8
+      },
+      "createdAt": "2026-03-29T14:13:54.098Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://https:/onlinetransfermoney",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T14:13:04.998Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T14:12:05.832Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "abc@321",
+        "score": 8
+      },
+      "createdAt": "2026-03-29T13:45:40.360Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "abc@321",
+        "score": 8
+      },
+      "createdAt": "2026-03-29T13:45:25.493Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "abc@321",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T13:44:59.166Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T13:44:22.086Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://https:/onlinemoneytransfer.com",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T13:44:00.615Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T13:43:28.552Z"
+    },
+    {
+      "type": "search",
+      "detail": "Payment scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "us@232",
+        "score": 0
+      },
+      "createdAt": "2026-03-29T13:27:39.839Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com logged in",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T13:26:57.045Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {
+        "target": "https://https:/onlineressortbooking",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T13:26:07.804Z"
+    },
+    {
+      "type": "login",
+      "detail": "nibrazfathima25@gmail.com created an account",
+      "userEmail": "nibrazfathima25@gmail.com",
+      "meta": {},
+      "createdAt": "2026-03-29T13:25:39.832Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "testuser@example.com",
+      "meta": {
+        "target": "https://welcome.com",
+        "score": 35
+      },
+      "createdAt": "2026-03-29T11:53:03.625Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "testuser@example.com",
+      "meta": {
+        "target": "https://welcome.com",
+        "score": 30
+      },
+      "createdAt": "2026-03-29T11:52:42.027Z"
+    },
+    {
+      "type": "search",
+      "detail": "Email scan executed",
+      "userEmail": "testuser@example.com",
+      "meta": {
+        "target": "billing-secure@gmail.com",
+        "score": 88
+      },
+      "createdAt": "2026-03-29T11:43:21.868Z"
+    },
+    {
+      "type": "search",
+      "detail": "Website scan executed",
+      "userEmail": "testuser@example.com",
+      "meta": {
+        "target": "http://secure-login-bonus.example.com/verify?token=1",
+        "score": 100
+      },
+      "createdAt": "2026-03-29T11:43:21.777Z"
+    },
+    {
+      "type": "feedback",
+      "detail": "Feedback submitted by Test User",
+      "userEmail": "testuser@example.com",
+      "meta": {},
+      "createdAt": "2026-03-29T11:42:10.212Z"
+    },
+    {
+      "type": "complaint",
+      "detail": "Complaint filed for https://fake-bank-login.example",
+      "userEmail": "testuser@example.com",
+      "meta": {
+        "target": "https://fake-bank-login.example"
+      },
+      "createdAt": "2026-03-29T11:42:10.124Z"
+    },
+    {
+      "type": "login",
+      "detail": "testuser@example.com logged in",
+      "userEmail": "testuser@example.com",
+      "meta": {},
+      "createdAt": "2026-03-29T11:39:52.659Z"
+    },
+    {
+      "type": "login",
+      "detail": "testuser@example.com created an account",
+      "userEmail": "testuser@example.com",
+      "meta": {},
+      "createdAt": "2026-03-29T11:39:52.489Z"
+    }
+  ],
+  "passwordResets": []
+}
